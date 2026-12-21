@@ -194,5 +194,11 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous"></script>
 <script src="js/main.js"></script>
 <script src="js/prices.js"></script>
+<script>
+window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
+// Counts taps on the call, text and email links (Vercel Web Analytics, no cookies).
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href,n=/^tel:/.test(h)?'Call':/^sms:/.test(h)?'Text':/^mailto:/.test(h)?'Email':null;if(n)va('event',{name:n,data:{page:location.pathname}});},true);
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
