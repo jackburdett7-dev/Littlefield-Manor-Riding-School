@@ -3,25 +3,47 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "www.horseridingguildford.co.uk"
         }
       ],
-      "destination": "https://horseridingguildford.co.uk/:path*",
+      "destination": "https://horseridingguildford.co.uk/",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.horseridingguildford.co.uk"
+        }
+      ],
+      "destination": "https://horseridingguildford.co.uk/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "littlefield-manor-riding-school.vercel.app"
         }
       ],
-      "destination": "https://horseridingguildford.co.uk/:path*",
+      "destination": "https://horseridingguildford.co.uk/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "littlefield-manor-riding-school.vercel.app"
+        }
+      ],
+      "destination": "https://horseridingguildford.co.uk/:path+",
       "permanent": true
     }
   ]
